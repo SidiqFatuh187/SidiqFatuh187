@@ -6,6 +6,12 @@
   </a>
 </div>
 
+<p align="center">
+  <a href="https://hub.xerj.org/contributors/SidiqFatuh187">
+    <img src="https://hub.xerj.org/contributors/SidiqFatuh187/badge.svg" alt="XERJ Corpus Hub contributor" />
+  </a>
+</p>
+
 ## 🎓 About Me
 
 - 🏫 **Computer Science Student** at **Universitas Bina Darma**
