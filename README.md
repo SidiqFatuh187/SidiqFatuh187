@@ -46,6 +46,6 @@
 
 <p align="center">
   <a href="https://www.mygithubstreak.my.id">
-    <img src="https://www.mygithubstreak.my.id/api/badge" alt="GitHub Streak Stats" />
+    <img src="https://www.mygithubstreak.my.id/api/badge?ring=a855f7&v=1795225085171" alt="MyStreak" />
   </a>
 </p>
