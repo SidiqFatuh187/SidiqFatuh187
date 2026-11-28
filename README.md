@@ -1,4 +1,4 @@
-<h2 align="center"> Hi, there! i'm SidiqFatuh 👋 </h2>
+<h2 align="center"> Hi, there! i'm Sidiq Fatuh Rahman👋 </h2>
 
 <div align="center">
   <a href="https://discord.com/users/1086241543217754142">
