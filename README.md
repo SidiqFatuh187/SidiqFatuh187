@@ -4,6 +4,9 @@
   <a href="https://discord.com/users/1086241543217754142">
     <img src="https://lanyard.cnrad.dev/api/1086241543217754142?borderRadius=30px&theme=dark&hideStatus=true&hideSpotify=true&showDisplayName=true&hideActivity=true" />
   </a>
+  <a href="https://sidiqfatuh.web.id">
+    <img src="https://img.shields.io/badge/Portfolio-sidiqfatuh.web.id-a855f7?style=flat&labelColor=0d182b" alt="Portfolio Website" />
+  </a>
 </div>
 
 <p align="center">
