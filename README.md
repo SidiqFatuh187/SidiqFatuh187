@@ -10,6 +10,7 @@
   <a href="https://hub.xerj.org/contributors/SidiqFatuh187">
     <img src="https://hub.xerj.org/contributors/SidiqFatuh187/badge.svg" alt="XERJ Corpus Hub contributor" />
   </a>
+  <a href="https://lounge.ai/@sidiqfatuh187"><img src="https://lounge.ai/api/badge/sidiqfatuh187" alt="Sidiq Fatuh Rahman on AI Lounge" height="22"></a>
    <a href="https://sidiqfatuh.web.id">
     <img src="https://img.shields.io/badge/Portfolio-sidiqfatuh.web.id-a855f7?style=flat&labelColor=0d182b" alt="Portfolio Website" />
   </a>
