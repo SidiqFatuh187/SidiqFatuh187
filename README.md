@@ -63,36 +63,70 @@ A few things about me:
 </table>
 
 
+
 ### 🚀 Things I've built
 
-A few projects I've worked on along the way.
+A mix of personal projects, real-world work, and things I've built out of curiosity.
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/SidiqFatuh187/TokoBaju">Stylaa</a></h3>
-      <p>A small fashion e-commerce project with product pages, a shopping cart, and checkout.</p>
-      <sub><code>Laravel</code> <code>PHP</code> <code>Blade</code></sub>
+      <h3>🏠 RR Kost</h3>
+      <p>A boarding house website with room details, a photo gallery, and WhatsApp contact for inquiries.</p>
+      <p><code>Next.js</code> <code>Web</code></p>
+      <a href="https://sidiqfatuh.web.id/id/projects/rr-kost/">View project</a> ·
+      <a href="https://www.rrkost.com/">Live site</a>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/SidiqFatuh187/Sistem-Laporan-Desa">Laporan Desa</a></h3>
-      <p>A citizen reporting system with different user roles, report tracking, and activity logs.</p>
-      <sub><code>Laravel</code> <code>REST API</code></sub>
+      <h3>🧺 Permai Laundry</h3>
+      <p>Worked on the backend for digital receipts, authentication, and WhatsApp ordering in a four-person team.</p>
+      <p><code>Express</code> <code>Prisma</code> <code>MySQL</code></p>
+      <a href="https://sidiqfatuh.web.id/id/projects/permai-laundry/">View project</a> ·
+      <a href="https://laundrypermai.web.id/">Live site</a>
+    </td>
+  </tr>
+  <tr>
+<td valign="top">
+  <h3>🕌 Mushola Display</h3>
+  <p>An offline Android app for displaying prayer times, alarms, and countdowns on a TV screen. Built for a local prayer room.</p>
+  <p><code>React</code> <code>JavaScript</code> <code>Android</code></p>
+  <p>
+    <a href="https://sidiqfatuh.web.id/id/projects/mushola-display/">View project</a>
+    · <sub>🔒 Private repository</sub>
+  </p>
+</td>
+    <td valign="top">
+      <h3>⚡ LaraTS</h3>
+      <p>A CLI tool for exploring project structures, generating architecture diagrams, and scaffolding modules.</p>
+      <p><code>TypeScript</code> <code>Node.js</code> <code>CLI</code></p>
+      <a href="https://sidiqfatuh.web.id/id/projects/larats-cli/">View project</a> ·
+      <a href="https://github.com/SidiqFatuh187/larats-cli">GitHub</a>
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <h3><a href="https://github.com/SidiqFatuh187/MoneyTracking">Cashflow Management</a></h3>
-      <p>A personal finance tracker for managing income, expenses, and wallet accounts.</p>
-      <sub><code>Laravel</code> <code>Filament</code></sub>
+      <h3>✅ Wassup Task</h3>
+      <p>A Laravel task manager with deadlines, WhatsApp reminders, and a Docker-based development setup.</p>
+      <p><code>Laravel</code> <code>Docker</code> <code>GitHub Actions</code></p>
+      <a href="https://sidiqfatuh.web.id/id/projects/todoapp-docker/">View project</a> ·
+      <a href="https://github.com/SidiqFatuh187/TodoAPP-Docker">GitHub</a>
     </td>
     <td valign="top">
-      <h3><a href="https://github.com/SidiqFatuh187?tab=repositories">More experiments</a></h3>
-      <p>Smaller projects, things I'm learning, and random ideas I decided to turn into code.</p>
-      <sub><code>GitHub</code> <code>Side Projects</code></sub>
+      <h3>📚 Absensi SMK</h3>
+      <p>A school attendance system with role-based access, class schedules, and Excel reports.</p>
+      <p><code>Laravel</code> <code>PHP</code> <code>Tailwind CSS</code></p>
+      <a href="https://sidiqfatuh.web.id/id/projects/sistem-absensi/">View project</a> ·
+      <a href="https://github.com/SidiqFatuh187/sistem-absensi-sekolah">GitHub</a>
     </td>
   </tr>
 </table>
+
+<p align="center">
+  <a href="https://sidiqfatuh.web.id/id/projects/">
+    <img src="https://img.shields.io/badge/Explore_All_Projects-a855f7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Explore all projects"/>
+  </a>
+</p>
+
 
 ### 🌱 Community & activity
 
