@@ -1,6 +1,6 @@
 <div align="center">
 
-# Sidiq Fatuh Rahman
+<h2 align="center" style="font-size:250px">Hi, Sidiq Fatuh Rahman 👋</h2>
 
 **Backend Developer mostly working with Laravel, currently learning Go & DevOps.**
 
